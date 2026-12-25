@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ollama on a home PC has no certificate, so plain http must be allowed. App code sends the access key only over https or inside the home network. -->
+<network-security-config><base-config cleartextTrafficPermitted="true" /></network-security-config>

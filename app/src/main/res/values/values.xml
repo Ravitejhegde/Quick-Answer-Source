@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quick Answer</string>
+    <color name="ground">#F6F7F4</color><color name="card">#FFFFFF</color><color name="ink">#16211C</color><color name="soft">#5A6761</color>
+    <color name="line">#DCE2DD</color><color name="brand">#0B6B4F</color><color name="on_brand">#FFFFFF</color><color name="tint">#E0EFE8</color><color name="warn">#A8410F</color>
+    <color name="icon_ground">#0B6B4F</color><bool name="light_bars">true</bool>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/brand</item><item name="android:colorAccent">@color/brand</item>
+        <item name="android:windowBackground">@color/ground</item><item name="android:statusBarColor">@color/ground</item><item name="android:navigationBarColor">@color/ground</item>
+        <item name="android:windowLightStatusBar">true</item><item name="android:windowLightNavigationBar">true</item>
+        <item name="android:textColorPrimary">@color/ink</item><item name="android:textColorSecondary">@color/soft</item>
+    </style>
+</resources>
